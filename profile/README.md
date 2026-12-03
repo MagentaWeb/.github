@@ -1,3 +1,4 @@
+![image](https://files.magentaweb.de/assets/mw/nodnake-breit.png)
 # The MagentaWeb GitHub Organization
 The GitHub organization "MagentaWeb" is the repository collection of **all** MagentaWeb Project [(more here)](https://www.magentaweb.de/projects). We develop things. And you use em. That all. We develop, you use them, we like you and you like it.
 
